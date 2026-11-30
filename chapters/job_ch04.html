@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job 4 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .view-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 1.75rem; flex-wrap: wrap; }
+    .view-toggle button { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .view-toggle button:hover { background: #f0eeea; }
+    .view-toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    body.mode-parallel .verse { grid-template-columns: 1fr 1fr; }
+    body.mode-latin .english, body.mode-english .latin { display: none; }
+    body.mode-latin .verse, body.mode-english .verse { grid-template-columns: 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.12rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { body.mode-parallel .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+</head>
+<body class="mode-parallel">
+  <header>
+    <h1>Book of Job — Chapter 4</h1>
+    <p class="subtitle">Literal translation from the Latin Vulgate · Parallel edition</p>
+  </header>
+  <div class="nav">
+    <a href="job_ch03.html">← Previous</a>
+    <a href="https://github.com/alcirion/job-vulgate-literal-english">Index</a>
+    <a href="job_ch05.html">Next →</a>
+  </div>
+  <div class="view-toggle">
+    <button data-mode="latin">Latin</button>
+    <button data-mode="english">English</button>
+    <button data-mode="parallel" class="active">Parallel</button>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>respondens autem Eliphaz Themanites dixit</div><div class="english"><span class="verse-num">1</span>Then Eliphaz the Temanite answered and said:</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>si coeperimus loqui tibi forsitan moleste accipies sed conceptum sermonem tenere quis poterit</div><div class="english"><span class="verse-num">2</span>If someone tries to speak with you, will you be offended? But who can keep from speaking?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>ecce docuisti multos et manus lassas roborasti</div><div class="english"><span class="verse-num">3</span>Look, you have instructed many, and you have strengthened weak hands.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>vacillantes confirmaverunt sermones tui et genua trementia confortasti</div><div class="english"><span class="verse-num">4</span>Your words have supported those who were stumbling, and you have made firm the feeble knees.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>nunc autem venit super te plaga et defecisti tetigit te et conturbatus es</div><div class="english"><span class="verse-num">5</span>But now trouble has come upon you, and you are discouraged; it strikes you, and you are dismayed.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>timor tuus fiducia tua spes tua et perfectio viarum tuarum</div><div class="english"><span class="verse-num">6</span>Is not your fear of God your confidence, and the integrity of your ways your hope?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>recordare obsecro te quis umquam innocens periit aut quando recti deleti sunt</div><div class="english"><span class="verse-num">7</span>Remember: who that was innocent ever perished? Or where were the upright destroyed?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>quin potius vidi eos qui operantur iniquitatem et seminant dolores et metunt eos</div><div class="english"><span class="verse-num">8</span>As I have seen, those who plow iniquity and sow trouble reap the same.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>flante Deo periisse et spiritu irae eius esse consumptos</div><div class="english"><span class="verse-num">9</span>By the breath of God they perish, and by the blast of his anger they are consumed.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>rugitus leonis et vox leaenae et dentes catulorum leonum contriti sunt</div><div class="english"><span class="verse-num">10</span>The roar of the lion, the voice of the fierce lion, and the teeth of the young lions are broken.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>tigris periit eo quod non haberet praedam et catuli leonis dissipati sunt</div><div class="english"><span class="verse-num">11</span>The strong lion perishes for lack of prey, and the cubs of the lioness are scattered.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">12</span>porro ad me verbum absconditum dictum est et quasi furtive suscepit auris mea venas susurri eius</div><div class="english"><span class="verse-num">12</span>Now a word was brought to me secretly; my ear received a whisper of it.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">13</span>in horrore visionis nocturnae quando solet sopor occupare homines</div><div class="english"><span class="verse-num">13</span>In troubled thoughts from the visions of the night, when deep sleep falls on people,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">14</span>pavor tenuit me et tremor et omnia ossa mea perterrita sunt</div><div class="english"><span class="verse-num">14</span>dread came upon me, and trembling, which made all my bones shake.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">15</span>et cum spiritus me praesente transiret inhorruerunt pili carnis meae</div><div class="english"><span class="verse-num">15</span>A spirit glided past my face; the hair of my flesh stood up.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">16</span>stetit quidam cuius non agnoscebam vultum imago coram oculis meis et vocem quasi aurae lenis audivi</div><div class="english"><span class="verse-num">16</span>It stood still, but I could not discern its appearance. A form was before my eyes; there was silence, then I heard a voice:</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">17</span>numquid homo Dei conparatione iustificabitur aut factore suo purior erit vir</div><div class="english"><span class="verse-num">17</span>‘Can a mortal be more righteous than God? Can a man be more pure than his Maker?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">18</span>ecce qui serviunt ei non sunt stabiles et in angelis suis repperit pravitatem</div><div class="english"><span class="verse-num">18</span>Even in his servants he puts no trust, and his angels he charges with error;</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">19</span>quanto magis hii qui habitant domos luteas qui terrenum habent fundamentum consumentur velut a tinea</div><div class="english"><span class="verse-num">19</span>how much more those who dwell in houses of clay, whose foundation is in the dust, who are crushed like the moth.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">20</span>de mane usque ad vesperum succidentur et quia nullus intellegit in aeternum peribunt</div><div class="english"><span class="verse-num">20</span>Between morning and evening they are broken to pieces; unnoticed, they perish forever.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">21</span>qui autem reliqui fuerint auferentur ex eis morientur et non in sapientia</div><div class="english"><span class="verse-num">21</span>Is not the rope of their tent pulled up within them? They die without wisdom.’</div></div>
+  </main>
+  <footer>Bellefair (English) + Source Sans 3 (Latin)</footer>
+  <script>
+    document.querySelectorAll('.view-toggle button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.view-toggle button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.body.className = 'mode-' + btn.dataset.mode;
+      });
+    });
+  </script>
+</body>
+</html>
