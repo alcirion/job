@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job 6 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .view-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 1.75rem; flex-wrap: wrap; }
+    .view-toggle button { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .view-toggle button:hover { background: #f0eeea; }
+    .view-toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    body.mode-parallel .verse { grid-template-columns: 1fr 1fr; }
+    body.mode-latin .english, body.mode-english .latin { display: none; }
+    body.mode-latin .verse, body.mode-english .verse { grid-template-columns: 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.12rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { body.mode-parallel .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+</head>
+<body class="mode-parallel">
+  <header>
+    <h1>Book of Job — Chapter 6</h1>
+    <p class="subtitle">Literal translation from the Latin Vulgate · Parallel edition</p>
+  </header>
+  <div class="nav">
+    <a href="job_ch05.html">← Previous</a>
+    <a href="https://github.com/alcirion/job-vulgate-literal-english">Index</a>
+    <a href="job_ch07.html">Next →</a>
+  </div>
+  <div class="view-toggle">
+    <button data-mode="latin">Latin</button>
+    <button data-mode="english">English</button>
+    <button data-mode="parallel" class="active">Parallel</button>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>respondens autem Iob dixit</div><div class="english"><span class="verse-num">1</span>Then Job answered and said:</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>utinam adpenderentur peccata mea quibus iram merui et calamitas quam patior in statera</div><div class="english"><span class="verse-num">2</span>Oh that my grief were fully weighed, and my calamity laid with it on the scales!</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>quasi harena maris haec gravior appareret unde et verba mea dolore sunt plena</div><div class="english"><span class="verse-num">3</span>For then it would be heavier than the sand of the sea; therefore my words have been rash.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>quia sagittae Domini in me sunt quarum indignatio ebibit spiritum meum et terrores Domini militant contra me</div><div class="english"><span class="verse-num">4</span>For the arrows of the Almighty are in me; my spirit drinks their poison; the terrors of God are arrayed against me.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>numquid rugiet onager cum habuerit herbam aut mugiet bos cum ante praesepe plenum steterit</div><div class="english"><span class="verse-num">5</span>Does the wild donkey bray when it has grass, or the ox low over its fodder?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>aut poterit comedi insulsum quod non est sale conditum aut potest aliquis gustare quod gustatum adfert mortem</div><div class="english"><span class="verse-num">6</span>Can that which is tasteless be eaten without salt, or is there any taste in the juice of the mallow?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>quae prius nolebat tangere anima mea nunc prae angustia cibi mei sunt</div><div class="english"><span class="verse-num">7</span>My appetite refuses to touch them; they are as food that is loathsome to me.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>quis det ut veniat petitio mea et quod expecto tribuat mihi Deus</div><div class="english"><span class="verse-num">8</span>Oh that I might have my request, and that God would grant my desire,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>et qui coepit ipse me conterat solvat manum suam et succidat me</div><div class="english"><span class="verse-num">9</span>that it would please God to crush me, that he would let loose his hand and cut me off!</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>et haec mihi sit consolatio ut adfligens me dolore non parcat nec contradicam sermonibus Sancti</div><div class="english"><span class="verse-num">10</span>This would be my comfort; I would even exult in pain that does not spare, for I have not denied the words of the Holy One.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>quae est enim fortitudo mea ut sustineam aut quis finis meus ut patienter agam</div><div class="english"><span class="verse-num">11</span>What is my strength, that I should wait? And what is my end, that I should be patient?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">12</span>nec fortitudo lapidum fortitudo mea nec caro mea aenea est</div><div class="english"><span class="verse-num">12</span>Is my strength the strength of stones, or is my flesh bronze?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">13</span>ecce non est auxilium mihi in me et necessarii quoque mei recesserunt a me</div><div class="english"><span class="verse-num">13</span>Have I any help in me, when resource is driven from me?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">14</span>qui tollit ab amico suo misericordiam timorem Domini derelinquit</div><div class="english"><span class="verse-num">14</span>He who withholds kindness from a friend forsakes the fear of the Almighty.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">15</span>fratres mei praeterierunt me sicut torrens qui raptim transit in convallibus</div><div class="english"><span class="verse-num">15</span>My brothers are treacherous as a torrent-bed, as torrential streams that pass away,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">16</span>qui timent pruinam inruet super eos nix</div><div class="english"><span class="verse-num">16</span>which are dark with ice, and where the snow hides itself.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">17</span>tempore quo fuerint dissipati peribunt et ut incaluerit solventur de loco suo</div><div class="english"><span class="verse-num">17</span>When they melt, they disappear; when it is hot, they vanish from their place.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">18</span>involutae sunt semitae gressuum eorum ambulabunt in vacuum et peribunt</div><div class="english"><span class="verse-num">18</span>The caravans turn aside from their course; they go up into the waste and perish.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">19</span>considerate semitas Themae itinera Saba et expectate paulisper</div><div class="english"><span class="verse-num">19</span>The caravans of Tema look, the travelers of Sheba hope.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">20</span>confusi sunt quia speraverunt venerunt quoque usque ad me et pudore cooperti sunt</div><div class="english"><span class="verse-num">20</span>They are ashamed because they were confident; they come there and are disappointed.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">21</span>nunc venistis et modo videntes plagam meam timetis</div><div class="english"><span class="verse-num">21</span>For you have now become nothing; you see my calamity and are afraid.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">22</span>numquid dixi adferte mihi et de substantia vestra donate mihi</div><div class="english"><span class="verse-num">22</span>Have I said, ‘Make me a gift’? Or, ‘From your wealth offer a bribe for me’?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">23</span>vel liberate me de manu hostis et de manu robustorum eruite me</div><div class="english"><span class="verse-num">23</span>Or, ‘Deliver me from the hand of the adversary’? Or, ‘Redeem me from the hand of the ruthless’?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">24</span>docete me et ego tacebo et si quid forte ignoravi instruite me</div><div class="english"><span class="verse-num">24</span>Teach me, and I will be silent; make me understand how I have gone astray.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">25</span>quare detraxistis verbis veritatis cum e vobis nullus sit qui possit arguere</div><div class="english"><span class="verse-num">25</span>How forceful are upright words! But what does reproof from you prove?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">26</span>ad increpandum tantum eloquia concinnatis et subvertere nitimini amicum vestrum</div><div class="english"><span class="verse-num">26</span>Do you think that you can reprove words, when the speech of a despairing man is wind?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">27</span>super pupillum inruitis et subvertere nitimini amicum vestrum</div><div class="english"><span class="verse-num">27</span>You would even cast lots over the fatherless, and bargain over your friend.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">28</span>nunc igitur intuemini me et confitemini non esse in ore meo mendacium</div><div class="english"><span class="verse-num">28</span>But now, be pleased to look at me, for I will not lie to your face.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">29</span>respondete obsecro absque contentione et loquentes id quod iustum est iudicate</div><div class="english"><span class="verse-num">29</span>Please turn; let no injustice be done. Turn now; my vindication is at stake.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">30</span>et non invenietis iniquitatem in lingua mea nec in faucibus meis stultitia personabit</div><div class="english"><span class="verse-num">30</span>Is there any injustice on my tongue? Cannot my palate discern the cause of calamity?</div></div>
+  </main>
+  <footer>Bellefair (English) + Source Sans 3 (Latin)</footer>
+  <script>
+    document.querySelectorAll('.view-toggle button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.view-toggle button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.body.className = 'mode-' + btn.dataset.mode;
+      });
+    });
+  </script>
+</body>
+</html>
