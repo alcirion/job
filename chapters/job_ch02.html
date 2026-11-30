@@ -1,1 +1,77 @@
-placeholder
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job 2 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .view-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 1.75rem; flex-wrap: wrap; }
+    .view-toggle button { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .view-toggle button:hover { background: #f0eeea; }
+    .view-toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    body.mode-parallel .verse { grid-template-columns: 1fr 1fr; }
+    body.mode-latin .english, body.mode-english .latin { display: none; }
+    body.mode-latin .verse, body.mode-english .verse { grid-template-columns: 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.12rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { body.mode-parallel .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+</head>
+<body class="mode-parallel">
+  <header>
+    <h1>Book of Job — Chapter 2</h1>
+    <p class="subtitle">Literal translation from the Latin Vulgate · Parallel edition</p>
+  </header>
+  <div class="nav">
+    <a href="job_ch01.html">← Previous</a>
+    <a href="https://github.com/alcirion/job-vulgate-literal-english">Index</a>
+    <a href="job_ch03.html">Next →</a>
+  </div>
+  <div class="view-toggle">
+    <button data-mode="latin">Latin</button>
+    <button data-mode="english">English</button>
+    <button data-mode="parallel" class="active">Parallel</button>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>factum est autem cum quadam die venissent filii Dei et starent coram Domino venisset quoque Satan inter eos et staret in conspectu eius</div><div class="english"><span class="verse-num">1</span>It happened one day when the sons of God came to stand before the Lord, that Satan also came among them and stood in his presence.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>ut diceret Dominus ad Satan unde venis qui respondens ait circuivi terram et perambulavi eam</div><div class="english"><span class="verse-num">2</span>The Lord said to Satan, “Where have you come from?” He answered, “I have gone to and fro on the earth, and walked up and down on it.”</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>et dixit Dominus ad Satan numquid considerasti servum meum Iob quod non sit ei similis in terra vir simplex et rectus timens Deum ac recedens a malo et adhuc retinens innocentiam tu autem commovisti me adversus eum ut adfligerem illum frustra</div><div class="english"><span class="verse-num">3</span>The Lord said to Satan, “Have you considered my servant Job? There is no one like him on the earth, a man simple and upright, who fears God and turns away from evil. He still holds fast to his integrity, although you moved me against him to afflict him without cause.”</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>cui respondens Satan ait pellem pro pelle et cuncta quae habet homo dabit pro anima sua</div><div class="english"><span class="verse-num">4</span>Satan answered, “Skin for skin! A man will give all he has for his life.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>alioquin mitte manum tuam et tange os eius et carnem et tunc videbis quod in facie benedicat tibi</div><div class="english"><span class="verse-num">5</span>But stretch out your hand and touch his bone and his flesh, and he will surely curse you to your face.”</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>dixit ergo Dominus ad Satan ecce in manu tua est verumtamen animam illius serva</div><div class="english"><span class="verse-num">6</span>The Lord said to Satan, “Very well, he is in your power; only spare his life.”</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>egressus igitur Satan a facie Domini percussit Iob ulcere pessimo a planta pedis usque ad verticem eius</div><div class="english"><span class="verse-num">7</span>So Satan went out from the presence of the Lord and struck Job with painful sores from the sole of his foot to the crown of his head.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>qui testa saniem deradebat sedens in sterquilinio</div><div class="english"><span class="verse-num">8</span>Job took a piece of broken pottery to scrape himself, and he sat among the ashes.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>dixit autem illi uxor sua adhuc tu permanes in simplicitate tua benedic Deo et morere</div><div class="english"><span class="verse-num">9</span>Then his wife said to him, “Are you still holding on to your integrity? Curse God and die!”</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>qui ait ad illam quasi una de stultis locuta es si bona suscepimus de manu Domini quare mala non suscipiamus in omnibus his non peccavit Iob labiis suis</div><div class="english"><span class="verse-num">10</span>He replied, “You are talking like a foolish woman. Shall we accept good from God, and not trouble?” In all this, Job did not sin with his lips.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>igitur audientes tres amici Iob omne malum quod accidisset ei venerunt singuli de loco suo Eliphaz Themanites et Baldad Suites et Sophar Naamathites condixerant enim ut pariter venientes visitarent eum et consolarentur</div><div class="english"><span class="verse-num">11</span>When Job’s three friends heard about all the trouble that had come upon him, they set out from their homes—Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite. They had agreed to go together to sympathize with him and comfort him.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">12</span>cumque levassent procul oculos suos non cognoverunt eum et exclamantes ploraverunt scissisque vestibus sparserunt pulverem super caput suum in caelum</div><div class="english"><span class="verse-num">12</span>When they saw him from a distance, they could hardly recognize him. They began to weep aloud, tore their robes, and sprinkled dust on their heads.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">13</span>et sederunt cum eo in terram septem diebus et septem noctibus et nemo loquebatur ei verbum videbant enim dolorem esse vehementem</div><div class="english"><span class="verse-num">13</span>Then they sat on the ground with him for seven days and seven nights. No one said a word to him, because they saw how great his suffering was.</div></div>
+  </main>
+  <footer>Bellefair (English) + Source Sans 3 (Latin)</footer>
+  <script>
+    document.querySelectorAll('.view-toggle button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.view-toggle button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.body.className = 'mode-' + btn.dataset.mode;
+      });
+    });
+  </script>
+</body>
+</html>
