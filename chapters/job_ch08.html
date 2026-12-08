@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job 8 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .view-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 1.75rem; flex-wrap: wrap; }
+    .view-toggle button { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .view-toggle button:hover { background: #f0eeea; }
+    .view-toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    body.mode-parallel .verse { grid-template-columns: 1fr 1fr; }
+    body.mode-latin .english, body.mode-english .latin { display: none; }
+    body.mode-latin .verse, body.mode-english .verse { grid-template-columns: 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.12rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { body.mode-parallel .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+</head>
+<body class="mode-parallel">
+  <header>
+    <h1>Book of Job — Chapter 8</h1>
+    <p class="subtitle">Literal translation from the Latin Vulgate · Parallel edition</p>
+  </header>
+  <div class="nav">
+    <a href="job_ch07.html">← Previous</a>
+    <a href="index.html">Index</a>
+    <a href="job_ch09.html">Next →</a>
+  </div>
+  <div class="view-toggle">
+    <button data-mode="latin">Latin</button>
+    <button data-mode="english">English</button>
+    <button data-mode="parallel" class="active">Parallel</button>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>respondens autem Baldad Suites dixit</div><div class="english"><span class="verse-num">1</span>Then Bildad the Shuhite answered and said:</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>usque ad quem finem loqueris talia et spiritus multiplex sermonis oris tui</div><div class="english"><span class="verse-num">2</span>How long will you say these things, and the words of your mouth be a great wind?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>numquid Deus subplantat iudicium et Omnipotens subvertit quod iustum est</div><div class="english"><span class="verse-num">3</span>Does God pervert justice? Or does the Almighty pervert the right?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>etiam si filii tui peccaverunt ei et dimisit eos in manu iniquitatis suae</div><div class="english"><span class="verse-num">4</span>If your children have sinned against him, he has delivered them into the hand of their transgression.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>tu tamen si diluculo consurrexeris ad Deum et Omnipotentem fueris deprecatus</div><div class="english"><span class="verse-num">5</span>If you will seek God and plead with the Almighty for mercy,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>si mundus et rectus incesseris statim evigilabit ad te et pacatum reddet habitaculum iustitiae tuae</div><div class="english"><span class="verse-num">6</span>if you are pure and upright, surely then he will rouse himself for you and restore your rightful habitation.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>in tantum ut priora tua fuerint parva et novissima tua multiplicentur nimis</div><div class="english"><span class="verse-num">7</span>And though your beginning was small, your latter days will be very great.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>interroga enim generationem pristinam et diligenter investiga patrum memoriam</div><div class="english"><span class="verse-num">8</span>For inquire, please, of bygone ages, and consider what the fathers have searched out.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>hesterni quippe sumus et ignoramus quoniam sicut umbra dies nostri sunt super terram</div><div class="english"><span class="verse-num">9</span>For we are but of yesterday and know nothing, for our days on earth are a shadow.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>et ipsi docebunt te loquentur tibi et de corde suo proferent eloquia</div><div class="english"><span class="verse-num">10</span>Will they not teach you and tell you and utter words out of their understanding?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>numquid vivere potest scirpus absque humore aut crescere carectum sine aqua</div><div class="english"><span class="verse-num">11</span>Can papyrus grow where there is no marsh? Can reeds flourish where there is no water?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">12</span>cum adhuc sit in flore nec carpatur manu ante omnes herbas arescit</div><div class="english"><span class="verse-num">12</span>While yet in flower and not cut down, they wither before any other plant.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">13</span>sic viae omnium qui obliviscuntur Deum et spes hypocritae peribit</div><div class="english"><span class="verse-num">13</span>Such are the paths of all who forget God; the hope of the godless shall perish.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">14</span>non ei placebit vecordia sua et sicut tela aranearum fiducia eius</div><div class="english"><span class="verse-num">14</span>His confidence is severed, and his trust is a spider’s web.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">15</span>innitetur super domum suam et non stabit fulciet eam et non consurget</div><div class="english"><span class="verse-num">15</span>He leans against his house, but it does not stand; he lays hold of it, but it does not endure.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">16</span>humectus videtur antequam veniat sol et in horto suo germen eius egreditur</div><div class="english"><span class="verse-num">16</span>He is a lush plant before the sun, and his shoots spread over his garden.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">17</span>super acervum petrarum radices eius et inter lapides commorabitur</div><div class="english"><span class="verse-num">17</span>His roots entwine the stone heap; he looks upon a house of stones.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">18</span>si absorbuerit eum de loco suo negabit eum et dicet non novi te</div><div class="english"><span class="verse-num">18</span>If he is destroyed from his place, then it will deny him, saying, ‘I have never seen you.’</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">19</span>haec est enim laetitia viae eius ut rursum de terra alii germinentur</div><div class="english"><span class="verse-num">19</span>Behold, this is the joy of his way, and out of the soil others will spring.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">20</span>Deus non proiciet simplicem nec porriget manum malignis</div><div class="english"><span class="verse-num">20</span>Behold, God will not reject a blameless man, nor take the hand of evildoers.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">21</span>donec impleatur risu os tuum et labia tua iubilo</div><div class="english"><span class="verse-num">21</span>He will yet fill your mouth with laughter, and your lips with shouting.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">22</span>qui oderunt te induentur confusione et tabernaculum impiorum non subsistet</div><div class="english"><span class="verse-num">22</span>Those who hate you will be clothed with shame, and the tent of the wicked will be no more.</div></div>
+  </main>
+  <footer>Bellefair (English) + Source Sans 3 (Latin)</footer>
+  <script>
+    document.querySelectorAll('.view-toggle button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.view-toggle button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.body.className = 'mode-' + btn.dataset.mode;
+      });
+    });
+  </script>
+</body>
+</html>
