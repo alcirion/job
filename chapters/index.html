@@ -11,7 +11,7 @@
     .subtitle { text-align: center; color: #5c5c5c; font-style: italic; margin-bottom: 2rem; }
     .chapter-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.6rem; margin: 2rem 0; }
     .chapter-list a { display: block; text-align: center; padding: 0.7rem; background: #fff; border: 1px solid #e0ddd6; border-radius: 6px; text-decoration: none; color: #2c3e50; font-weight: 600; transition: all 0.15s; }
-    .chapter-list a:hover { background: #2c3e50; color: #fff; }
+    .chapter-list a:hover, .chapter-list a.available:hover { background: #2c3e50; color: #fff; }
     .chapter-list a.available { border-color: #2c3e50; }
     footer { text-align: center; margin-top: 3rem; font-size: 0.85rem; color: #5c5c5c; }
     .note { background: #f4f2ee; padding: 1rem; border-radius: 6px; margin: 1.5rem 0; font-size: 0.95rem; }
@@ -23,7 +23,7 @@
 
   <div class="note">
     Each chapter has Latin | English | Parallel view toggles.<br>
-    Open any chapter and use the preview link pattern with htmlpreview.github.io.
+    Preview any chapter: prepend <code>https://htmlpreview.github.io/?</code> to the raw GitHub URL.
   </div>
 
   <div class="chapter-list">
@@ -34,7 +34,7 @@
     <a class="available" href="job_ch05.html">Chapter 5</a>
     <a class="available" href="job_ch06.html">Chapter 6</a>
     <a class="available" href="job_ch07.html">Chapter 7</a>
-    <a href="#">Chapter 8</a>
+    <a class="available" href="job_ch08.html">Chapter 8</a>
     <a href="#">Chapter 9</a>
     <a href="#">Chapter 10</a>
     <a href="#">Chapter 11</a>
@@ -49,7 +49,7 @@
 
   <footer>
     Source: CLTK Latin Library (Vulgate) · Public domain<br>
-    Chapters 1–7 currently available · More being added
+    Chapters 1–8 currently available · More being added
   </footer>
 </body>
 </html>
