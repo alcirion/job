@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job 9 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .view-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 1.75rem; flex-wrap: wrap; }
+    .view-toggle button { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .view-toggle button:hover { background: #f0eeea; }
+    .view-toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    body.mode-parallel .verse { grid-template-columns: 1fr 1fr; }
+    body.mode-latin .english, body.mode-english .latin { display: none; }
+    body.mode-latin .verse, body.mode-english .verse { grid-template-columns: 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.12rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { body.mode-parallel .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+</head>
+<body class="mode-parallel">
+  <header>
+    <h1>Book of Job — Chapter 9</h1>
+    <p class="subtitle">Literal translation from the Latin Vulgate · Parallel edition</p>
+  </header>
+  <div class="nav">
+    <a href="job_ch08.html">← Previous</a>
+    <a href="index.html">Index</a>
+    <a href="job_ch10.html">Next →</a>
+  </div>
+  <div class="view-toggle">
+    <button data-mode="latin">Latin</button>
+    <button data-mode="english">English</button>
+    <button data-mode="parallel" class="active">Parallel</button>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>et respondens Iob ait</div><div class="english"><span class="verse-num">1</span>Then Job answered and said:</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>vere scio quod ita sit et quod non iustificetur homo compositus Deo</div><div class="english"><span class="verse-num">2</span>Truly I know that it is so: But how can a man be in the right before God?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>si voluerit contendere cum eo non poterit ei respondere unum pro mille</div><div class="english"><span class="verse-num">3</span>If one wished to contend with him, one could not answer him once in a thousand times.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>sapiens corde est et fortis robore quis restitit ei et pacem habuit</div><div class="english"><span class="verse-num">4</span>He is wise in heart and mighty in strength—who has hardened himself against him, and succeeded?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>qui transtulit montes et nescierunt quos subvertit in furore suo</div><div class="english"><span class="verse-num">5</span>He who removes mountains, and they know it not, when he overturns them in his anger,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>qui commovet terram de loco suo et columnae eius concutiuntur</div><div class="english"><span class="verse-num">6</span>who shakes the earth out of its place, and its pillars tremble;</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>qui praecipit soli et non oritur et stellas claudit quasi sub signaculo</div><div class="english"><span class="verse-num">7</span>who commands the sun, and it does not rise; who seals up the stars;</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>qui extendit caelos solus et graditur super fluctus maris</div><div class="english"><span class="verse-num">8</span>who alone stretched out the heavens and trampled the waves of the sea;</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>qui facit Arcturum et Oriona et Hyadas et interiora austri</div><div class="english"><span class="verse-num">9</span>who made the Bear and Orion, the Pleiades and the chambers of the south;</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>qui facit magna et inscrutabilia et mirabilia quorum non est numerus</div><div class="english"><span class="verse-num">10</span>who does great things beyond searching out, and marvelous things beyond number.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>si venerit ad me non videbo si abierit non intellegam</div><div class="english"><span class="verse-num">11</span>Behold, he passes by me, and I see him not; he moves on, but I do not perceive him.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">12</span>si repente interroget quis respondebit ei vel quis dicere potest quare facis sic</div><div class="english"><span class="verse-num">12</span>Behold, he snatches away; who can turn him back? Who will say to him, ‘What are you doing?’</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">13</span>Deus cuius resistere irae nemo potest et sub quo curvantur qui portant orbem</div><div class="english"><span class="verse-num">13</span>God will not turn back his anger; beneath him bowed the helpers of Rahab.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">14</span>quantus ergo sum ego qui respondeam ei et loquar verbis meis cum eo</div><div class="english"><span class="verse-num">14</span>How then can I answer him, choosing my words with him?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">15</span>qui etiam si habuero quippiam iustum non respondebo sed meum iudicem deprecabor</div><div class="english"><span class="verse-num">15</span>Though I am in the right, I cannot answer him; I must appeal for mercy to my accuser.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">16</span>et cum invocantem exaudierit me non credo quod audierit vocem meam</div><div class="english"><span class="verse-num">16</span>If I summoned him and he answered me, I would not believe that he was listening to my voice.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">17</span>in turbine enim conteret me et multiplicabit vulnera mea etiam sine causa</div><div class="english"><span class="verse-num">17</span>For he crushes me with a tempest and multiplies my wounds without cause;</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">18</span>non concedit requiescere spiritum meum et implet me amaritudinibus</div><div class="english"><span class="verse-num">18</span>he will not let me get my breath, but fills me with bitterness.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">19</span>si fortitudo quaeritur robustissimus est si aequitas iudicii nemo audebit pro me testimonium dicere</div><div class="english"><span class="verse-num">19</span>If it is a contest of strength, behold, he is mighty! If it is a matter of justice, who can summon him?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">20</span>si iustificare me voluero os meum condemnabit me si innocentem ostendero pravum me conprobabit</div><div class="english"><span class="verse-num">20</span>Though I am in the right, my own mouth would condemn me; though I am blameless, he would prove me perverse.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">21</span>etiam si simplex fuero hoc ipsum ignorabit anima mea et taedebit me vitae meae</div><div class="english"><span class="verse-num">21</span>I am blameless; I regard not myself; I loathe my life.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">22</span>unum est quod dixi et innocentem et impium ipse consumit</div><div class="english"><span class="verse-num">22</span>It is all one; therefore I say, ‘He destroys both the blameless and the wicked.’</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">23</span>si flagellat occidat semel et non de poenis innocentum rideat</div><div class="english"><span class="verse-num">23</span>When disaster brings sudden death, he mocks at the calamity of the innocent.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">24</span>terra data est in manus impii vultum iudicum eius operit quod si non ipse est quis ergo est</div><div class="english"><span class="verse-num">24</span>The earth is given into the hand of the wicked; he covers the faces of its judges—if it is not he, who then is it?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">25</span>dies mei velociores fuerunt cursore fugerunt et non viderunt bonum</div><div class="english"><span class="verse-num">25</span>My days are swifter than a runner; they flee away; they see no good.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">26</span>pertransierunt quasi naves poma portantes sicut aquila volans ad escam</div><div class="english"><span class="verse-num">26</span>They go by like skiffs of reed, like an eagle swooping on the prey.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">27</span>cum dixero nequaquam ita loquar muto vultum meum et dolore torqueor</div><div class="english"><span class="verse-num">27</span>If I say, ‘I will forget my complaint, I will put off my sad face, and be of good cheer,’</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">28</span>vereor omnia opera mea sciens quod non parcere s mihi</div><div class="english"><span class="verse-num">28</span>I become afraid of all my suffering, for I know you will not hold me innocent.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">29</span>si autem et sic impius sum quare frustra laboravi</div><div class="english"><span class="verse-num">29</span>I shall be condemned; why then do I labor in vain?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">30</span>si lotus fuero quasi aquis nivis et fulserint velut mundissimae manus meae</div><div class="english"><span class="verse-num">30</span>If I wash myself with snow and cleanse my hands with lye,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">31</span>tamen sordibus intinges me et abominabuntur me vestimenta mea</div><div class="english"><span class="verse-num">31</span>yet you will plunge me into a pit, and my own clothes will abhor me.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">32</span>neque enim viro qui similis mei est respondebo et ut aequo iudicio mecum veniat</div><div class="english"><span class="verse-num">32</span>For he is not a man, as I am, that I might answer him, that we should come to trial together.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">33</span>non est qui utrumque valeat arguere et ponere manum suam in ambobus</div><div class="english"><span class="verse-num">33</span>There is no arbiter between us, who might lay his hand on us both.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">34</span>auferat a me virgam suam et pavor eius non me terreat</div><div class="english"><span class="verse-num">34</span>Let him take his rod away from me, and let not dread of him terrify me.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">35</span>loquar et non timebo eum nec enim possum metuens respondere</div><div class="english"><span class="verse-num">35</span>Then I would speak without fear of him, for I am not so in myself.</div></div>
+  </main>
+  <footer>Bellefair (English) + Source Sans 3 (Latin)</footer>
+  <script>
+    document.querySelectorAll('.view-toggle button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.view-toggle button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.body.className = 'mode-' + btn.dataset.mode;
+      });
+    });
+  </script>
+</body>
+</html>
