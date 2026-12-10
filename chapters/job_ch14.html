@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job 14 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .view-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 1.75rem; flex-wrap: wrap; }
+    .view-toggle button { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .view-toggle button:hover { background: #f0eeea; }
+    .view-toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    body.mode-parallel .verse { grid-template-columns: 1fr 1fr; }
+    body.mode-latin .english, body.mode-english .latin { display: none; }
+    body.mode-latin .verse, body.mode-english .verse { grid-template-columns: 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.12rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { body.mode-parallel .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+</head>
+<body class="mode-parallel">
+  <header>
+    <h1>Book of Job — Chapter 14</h1>
+    <p class="subtitle">Literal translation from the Latin Vulgate · Parallel edition</p>
+  </header>
+  <div class="nav">
+    <a href="job_ch13.html">← Previous</a>
+    <a href="index.html">Index</a>
+    <a href="job_ch15.html">Next →</a>
+  </div>
+  <div class="view-toggle">
+    <button data-mode="latin">Latin</button>
+    <button data-mode="english">English</button>
+    <button data-mode="parallel" class="active">Parallel</button>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>homo natus de muliere brevi vivens tempore repletur multis miseriis</div><div class="english"><span class="verse-num">1</span>Man who is born of a woman is few of days and full of trouble.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>quasi flos egreditur et conteritur et fugit velut umbra et numquam in eodem statu permanet</div><div class="english"><span class="verse-num">2</span>He comes out like a flower and withers; he flees like a shadow and continues not.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>et dignum ducis super huiuscemodi aperire oculos tuos et adducere eum tecum in iudicium</div><div class="english"><span class="verse-num">3</span>And do you open your eyes on such a one and bring me into judgment with you?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>quis potest facere mundum de inmundo conceptum semine nonne tu qui solus es</div><div class="english"><span class="verse-num">4</span>Who can bring a clean thing out of an unclean? There is not one.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>breves dies hominis sunt numerus mensuum eius apud te est constituisti terminos eius qui praeteriri non poterunt</div><div class="english"><span class="verse-num">5</span>Since his days are determined, and the number of his months is with you, and you have appointed his limits that he cannot pass,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>recede paululum ab eo ut quiescat donec optata veniat sicut mercennarii dies eius</div><div class="english"><span class="verse-num">6</span>look away from him and leave him alone, that he may enjoy, like a hired hand, his day.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>lignum habet spem si praecisum fuerit rursum virescit et rami eius pullulant</div><div class="english"><span class="verse-num">7</span>For there is hope for a tree, if it be cut down, that it will sprout again, and that its shoots will not cease.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>si senuerit in terra radix eius et in pulvere emortuus fuerit truncus illius</div><div class="english"><span class="verse-num">8</span>Though its root grow old in the earth, and its stump die in the soil,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>ad odorem aquae germinabit et faciet comam quasi cum primum plantatum est</div><div class="english"><span class="verse-num">9</span>yet at the scent of water it will bud and put out branches like a young plant.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>homo vero cum mortuus fuerit et nudatus atque consumptus ubi quaeso est</div><div class="english"><span class="verse-num">10</span>But a man dies and is laid low; man breathes his last, and where is he?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>quomodo si recedant aquae de mari et fluvius vacuefactus arescat</div><div class="english"><span class="verse-num">11</span>As waters fail from a lake and a river wastes away and dries up,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">12</span>sic homo cum dormierit non resurget donec adteratur caelum non evigilabit nec consurget de somno suo</div><div class="english"><span class="verse-num">12</span>so a man lies down and rises not again; till the heavens are no more he will not awake or be roused out of his sleep.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">13</span>quis mihi hoc tribuat ut in inferno protegas me et abscondas me donec pertranseat furor tuus et constituas mihi tempus in quo recorderis mei</div><div class="english"><span class="verse-num">13</span>Oh that you would hide me in Sheol, that you would conceal me until your wrath be past, that you would appoint me a set time, and remember me!</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">14</span>putasne mortuus homo rursum vivat cunctis diebus quibus nunc milito expecto donec veniat inmutatio mea</div><div class="english"><span class="verse-num">14</span>If a man dies, shall he live again? All the days of my service I would wait, till my renewal should come.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">15</span>vocabis et ego respondebo tibi operi manuum tuarum porriges dexteram</div><div class="english"><span class="verse-num">15</span>You would call, and I would answer you; you would long for the work of your hands.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">16</span>tu quidem gressus meos dinumerasti sed parce peccatis meis</div><div class="english"><span class="verse-num">16</span>For then you would number my steps; you would not keep watch over my sin;</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">17</span>signasti quasi in sacculo delicta mea sed curasti iniquitatem meam</div><div class="english"><span class="verse-num">17</span>my transgression would be sealed up in a bag, and you would cover over my iniquity.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">18</span>mons cadens decidit et saxum transfertur de loco suo</div><div class="english"><span class="verse-num">18</span>But the mountain falls and crumbles away, and the rock is removed from its place;</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">19</span>lapides excavant aquae et adluvione paulatim terra consumitur et hominem ergo similiter perdes</div><div class="english"><span class="verse-num">19</span>the waters wear away the stones; the torrents wash away the soil of the earth; so you destroy the hope of man.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">20</span>roborasti eum paululum ut in perpetuum pertransiret inmutabis faciem eius et emittes eum</div><div class="english"><span class="verse-num">20</span>You prevail forever against him, and he passes; you change his countenance, and send him away.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">21</span>sive nobiles fuerint filii eius sive ignobiles non intellegit</div><div class="english"><span class="verse-num">21</span>His sons come to honor, and he does not know it; they are brought low, and he perceives it not.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">22</span>attamen caro eius dum vivit dolet et anima illius super semetipso lugebit</div><div class="english"><span class="verse-num">22</span>He feels only the pain of his own body, and he mourns only for himself.</div></div>
+  </main>
+  <footer>Bellefair (English) + Source Sans 3 (Latin)</footer>
+  <script>
+    document.querySelectorAll('.view-toggle button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.view-toggle button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.body.className = 'mode-' + btn.dataset.mode;
+      });
+    });
+  </script>
+</body>
+</html>
