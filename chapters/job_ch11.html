@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job 11 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .view-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 1.75rem; flex-wrap: wrap; }
+    .view-toggle button { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .view-toggle button:hover { background: #f0eeea; }
+    .view-toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    body.mode-parallel .verse { grid-template-columns: 1fr 1fr; }
+    body.mode-latin .english, body.mode-english .latin { display: none; }
+    body.mode-latin .verse, body.mode-english .verse { grid-template-columns: 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.12rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { body.mode-parallel .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+</head>
+<body class="mode-parallel">
+  <header>
+    <h1>Book of Job — Chapter 11</h1>
+    <p class="subtitle">Literal translation from the Latin Vulgate · Parallel edition</p>
+  </header>
+  <div class="nav">
+    <a href="job_ch10.html">← Previous</a>
+    <a href="index.html">Index</a>
+    <a href="job_ch12.html">Next →</a>
+  </div>
+  <div class="view-toggle">
+    <button data-mode="latin">Latin</button>
+    <button data-mode="english">English</button>
+    <button data-mode="parallel" class="active">Parallel</button>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>respondens autem Sophar Naamathites dixit</div><div class="english"><span class="verse-num">1</span>Then Zophar the Naamathite answered and said:</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>numquid qui multa loquitur non et audiet aut vir verbosus iustificabitur</div><div class="english"><span class="verse-num">2</span>Should a multitude of words go unanswered, and a man full of talk be justified?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>tibi soli tacebunt homines et cum ceteros irriseris a nullo confutaberis</div><div class="english"><span class="verse-num">3</span>Should your babble silence men, and when you mock, shall no one shame you?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>dixisti enim purus est sermo meus et mundus sum in conspectu tuo</div><div class="english"><span class="verse-num">4</span>For you say, ‘My doctrine is pure, and I am clean in God’s eyes.’</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>atque utinam Deus loqueretur tecum et aperiret labia sua tibi</div><div class="english"><span class="verse-num">5</span>But oh, that God would speak and open his lips to you,</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>ut ostenderet tibi secreta sapientiae et quod multiplex esset lex eius et intellegeres quod multo minora exigaris a Deo quam meretur iniquitas tua</div><div class="english"><span class="verse-num">6</span>and that he would tell you the secrets of wisdom! For he is manifold in understanding. Know then that God exacts of you less than your guilt deserves.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>forsitan vestigia Dei conprehendes et usque ad perfectum Omnipotentem repperies</div><div class="english"><span class="verse-num">7</span>Can you find out the deep things of God? Can you find out the limit of the Almighty?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>excelsior caelo est et quid facies profundior inferno et unde cognosces</div><div class="english"><span class="verse-num">8</span>It is higher than heaven—what can you do? Deeper than Sheol—what can you know?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>longior terrae mensura eius et latior mari</div><div class="english"><span class="verse-num">9</span>Its measure is longer than the earth and broader than the sea.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>si subverterit omnia vel in unum coartaverit quis contradicet ei</div><div class="english"><span class="verse-num">10</span>If he passes through and imprisons and summons the court, who can turn him back?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>ipse enim novit hominum vanitatem et videns iniquitatem nonne considerat</div><div class="english"><span class="verse-num">11</span>For he knows worthless men; when he sees iniquity, will he not consider it?</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">12</span>vir vanus in superbiam erigitur et tamquam pullum onagri se liberum natum putat</div><div class="english"><span class="verse-num">12</span>But a stupid man will get understanding when a wild donkey’s colt is born a man!</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">13</span>tu autem firmasti cor tuum et expandisti ad eum manus tuas</div><div class="english"><span class="verse-num">13</span>If you prepare your heart, you will stretch out your hands toward him.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">14</span>si iniquitatem quae est in manu tua abstuleris a te et non manserit in tabernaculo tuo iniustitia</div><div class="english"><span class="verse-num">14</span>If iniquity is in your hand, put it far away, and let not injustice dwell in your tents.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">15</span>tunc levare poteris faciem tuam sine macula et eris stabilis et non timebis</div><div class="english"><span class="verse-num">15</span>Surely then you will lift up your face without blemish; you will be secure and will not fear.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">16</span>miseriae quoque oblivisceris et quasi aquarum quae praeterierunt recordaberis</div><div class="english"><span class="verse-num">16</span>You will forget your misery; you will remember it as waters that have passed away.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">17</span>et quasi meridianus fulgor consurget tibi ad vesperam et cum te consumptum putaveris orieris ut lucifer</div><div class="english"><span class="verse-num">17</span>And your life will be brighter than the noonday; its darkness will be like the morning.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">18</span>et habebis fiduciam proposita tibi spe et defossus secure dormies</div><div class="english"><span class="verse-num">18</span>And you will feel secure, because there is hope; you will look around and take your rest in security.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">19</span>requiesces et non erit qui te exterreat et deprecabuntur faciem tuam plurimi</div><div class="english"><span class="verse-num">19</span>You will lie down, and none will make you afraid; many will court your favor.</div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">20</span>oculi autem impiorum deficient et effugium peribit ab eis et spes eorum abominatio animae</div><div class="english"><span class="verse-num">20</span>But the eyes of the wicked will fail; all way of escape will be lost to them, and their hope is to breathe their last.</div></div>
+  </main>
+  <footer>Bellefair (English) + Source Sans 3 (Latin)</footer>
+  <script>
+    document.querySelectorAll('.view-toggle button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.view-toggle button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.body.className = 'mode-' + btn.dataset.mode;
+      });
+    });
+  </script>
+</body>
+</html>
